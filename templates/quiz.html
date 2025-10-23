@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Online Quiz: Introduction to AI</title>
+  <link rel="stylesheet" href="/static/styles.css"/>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>AI Fundamentals Quiz</h1>
+      <div class="controls">
+        <button id="startBtn" class="btn btn-primary">Start Quiz</button>
+        <button id="stopBtn" class="btn btn-danger" disabled>Stop Quiz</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="quiz-content left">
+        <!-- Introduction Panel -->
+        <div id="introPanel" class="quiz-card">
+          <h2>Welcome to the AI Fundamentals Assessment</h2>
+          <div class="intro-content">
+            <h3>Quiz Instructions</h3>
+            <ul class="instructions-list">
+              <li><strong>Total Questions:</strong> 5 multiple-choice questions</li>
+              <li><strong>Time Limit:</strong> 8 minutes</li>
+              <li><strong>Passing Score:</strong> 60% (3 out of 5 correct)</li>
+              <li><strong>Attempts:</strong> This is attempt 1 of 3</li>
+            </ul>
+            
+            <h3>Proctoring Rules</h3>
+            <ul class="instructions-list">
+              <li>Your camera must remain on throughout the quiz</li>
+              <li>Ensure your face is clearly visible at all times</li>
+              <li>No multiple faces should be detected</li>
+              <li>Looking away from screen may trigger warnings</li>
+              <li>Using mobile phone will be flagged immediately</li>
+              <li>Suspicious activity will be logged and reviewed</li>
+            </ul>
+            
+            <h3>Before You Begin</h3>
+            <ul class="instructions-list">
+              <li>Find a quiet, well-lit location</li>
+              <li>Close all other applications and browser tabs</li>
+              <li>Ensure stable internet connection</li>
+              <li>Test your webcam before starting</li>
+            </ul>
+            
+            <p class="intro-footer">Click <strong>"Start Quiz"</strong> when you're ready to begin. Good luck!</p>
+          </div>
+        </div>
+
+        <!-- Quiz Questions Area -->
+        <div id="quizPanel" class="quiz-card" style="display: none;">
+          <h2 id="quizTitle">Quiz: Introduction to Artificial Intelligence</h2>
+          <p class="quiz-description">Answer all questions carefully. You can navigate between questions using the Previous/Next buttons.</p>
+          
+          <div class="quiz-questions-area">
+            
+            <div class="question-block" data-question-id="q1">
+              <h3 class="question-title">Question 1 of 5</h3>
+              <p class="question-text">What is supervised learning?</p>
+              <ul class="answers-list">
+                <li>
+                  <input type="radio" id="q1a1" name="q1" value="a" disabled>
+                  <label for="q1a1">Learning with labeled data (e.g., classification)</label>
+                </li>
+                <li>
+                  <input type="radio" id="q1a2" name="q1" value="b" disabled>
+                  <label for="q1a2">Learning without labels (e.g., clustering)</label>
+                </li>
+                <li>
+                  <input type="radio" id="q1a3" name="q1" value="c" disabled>
+                  <label for="q1a3">Learning through trial and error with rewards</label>
+                </li>
+              </ul>
+            </div>
+            
+            <div class="question-block" data-question-id="q2">
+              <h3 class="question-title">Question 2 of 5</h3>
+              <p class="question-text">Which algorithm is commonly used for image classification tasks?</p>
+              <ul class="answers-list">
+                <li>
+                  <input type="radio" id="q2a1" name="q2" value="a" disabled>
+                  <label for="q2a1">Linear Regression</label>
+                </li>
+                <li>
+                  <input type="radio" id="q2a2" name="q2" value="b" disabled>
+                  <label for="q2a2">Convolutional Neural Network (CNN)</label>
+                </li>
+                <li>
+                  <input type="radio" id="q2a3" name="q2" value="c" disabled>
+                  <label for="q2a3">K-Means Clustering</label>
+                </li>
+              </ul>
+            </div>
+
+            <div class="question-block" data-question-id="q3">
+              <h3 class="question-title">Question 3 of 5</h3>
+              <p class="question-text">What is overfitting in machine learning?</p>
+              <ul class="answers-list">
+                <li>
+                  <input type="radio" id="q3a1" name="q3" value="a" disabled>
+                  <label for="q3a1">When a model performs poorly on both training and test data</label>
+                </li>
+                <li>
+                  <input type="radio" id="q3a2" name="q3" value="b" disabled>
+                  <label for="q3a2">When a model learns training data too well and performs poorly on new data</label>
+                </li>
+                <li>
+                  <input type="radio" id="q3a3" name="q3" value="c" disabled>
+                  <label for="q3a3">When a model has too few parameters</label>
+                </li>
+              </ul>
+            </div>
+
+            <div class="question-block" data-question-id="q4">
+              <h3 class="question-title">Question 4 of 5</h3>
+              <p class="question-text">Natural Language Processing (NLP) is primarily concerned with:</p>
+              <ul class="answers-list">
+                <li>
+                  <input type="radio" id="q4a1" name="q4" value="a" disabled>
+                  <label for="q4a1">Processing and understanding human language</label>
+                </li>
+                <li>
+                  <input type="radio" id="q4a2" name="q4" value="b" disabled>
+                  <label for="q4a2">Analyzing numerical datasets</label>
+                </li>
+                <li>
+                  <input type="radio" id="q4a3" name="q4" value="c" disabled>
+                  <label for="q4a3">Creating computer graphics</label>
+                </li>
+              </ul>
+            </div>
+
+            <div class="question-block" data-question-id="q5">
+              <h3 class="question-title">Question 5 of 5</h3>
+              <p class="question-text">Which of the following best describes "Transfer Learning"?</p>
+              <ul class="answers-list">
+                <li>
+                  <input type="radio" id="q5a1" name="q5" value="a" disabled>
+                  <label for="q5a1">Training a model from scratch on a new task</label>
+                </li>
+                <li>
+                  <input type="radio" id="q5a2" name="q5" value="b" disabled>
+                  <label for="q5a2">Using a pre-trained model as a starting point for a new task</label>
+                </li>
+                <li>
+                  <input type="radio" id="q5a3" name="q5" value="c" disabled>
+                  <label for="q5a3">Transferring data between different storage systems</label>
+                </li>
+              </ul>
+            </div>
+
+          </div>
+          
+          <div class="quiz-footer">
+            <button id="prevBtn" class="btn btn-secondary" disabled>&larr; Previous</button>
+            <button id="nextBtn" class="btn btn-secondary" disabled>Next Question &rarr;</button>
+            <button id="submitBtn" class="btn btn-primary btn-submit" disabled style="display: none;">Submit Quiz</button>
+          </div>
+        </div>
+
+        <!-- Results Panel -->
+        <div id="resultsPanel" class="quiz-card" style="display: none;">
+          <h2>📊 Quiz Results</h2>
+          <div class="results-content">
+            <div class="score-summary">
+              <div class="score-circle">
+                <h3 id="scorePercentage">0%</h3>
+                <p id="scoreText">0 / 5 Correct</p>
+              </div>
+              <div class="score-status">
+                <h3 id="passFailStatus">-</h3>
+                <p id="statusMessage">-</p>
+              </div>
+            </div>
+
+            <div class="results-breakdown">
+              <h3>Question Breakdown</h3>
+              <div id="questionResults" class="question-results-list">
+                <!-- Results will be inserted here by JavaScript -->
+              </div>
+            </div>
+
+            <div class="results-actions">
+              <button id="reviewBtn" class="btn btn-secondary">Review Answers</button>
+              <button id="retakeBtn" class="btn btn-primary">Retake Quiz</button>
+            </div>
+
+            <div class="proctor-summary">
+              <h3>🎥 Proctoring Summary</h3>
+              <div id="proctoringSummary">
+                <p><strong>Total Warnings:</strong> <span id="totalWarnings">0</span></p>
+                <p><strong>Violations:</strong> <span id="violationCount">0</span></p>
+                <p><strong>Status:</strong> <span id="finalProctoringStatus">No issues detected</span></p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </section>
+
+     <aside class="proctor-panel right">
+  <div class="proctor-card">
+    <h3>🎥 Live Proctoring</h3>
+    
+    <div class="video-feed">
+      <h4>Your Camera Feed</h4>
+      <div class="video-container">
+        <video id="localVideo" autoplay muted playsinline style="display:block;"></video>
+        <img id="annotatedPreview" alt="Detection Preview" style="display:none;"/>
+      </div>
+      <div id="videoStatus" class="video-status">Initializing camera...</div>
+    </div>
+
+    <!-- Active alert banner -->
+    <div id="alertBanner" class="alert hidden" role="alert"></div>
+
+    <!-- Warnings History Section -->
+    <div class="warnings-section">
+      <h4>Warnings Log (<span id="warningCount">0</span>)</h4>
+      <div id="warningsList" class="warnings-list-container">
+        <p class="no-warnings">No warnings yet. Keep your face visible!</p>
+      </div>
+    </div>
+
+    <div class="status-message">
+      <p id="proctorStatusText">
+        <span class="status-indicator">⚫</span> Waiting to start...
+      </p>
+    </div>
+  </div>
+
+  <div class="info-card">
+    <h4>Quiz Progress</h4>
+    <div id="progressDisplay" class="timer-display">0 / 5</div>
+    <p class="info-text">Questions answered</p>
+  </div>
+
+  <div class="info-card">
+    <h4>⏱️ Time Remaining</h4>
+    <div id="timerDisplay" class="timer-display">8:00</div>
+    <p class="info-text">Time left to complete</p>
+  </div>
+
+  <div class="info-card">
+    <h4>📋 Attempt Info</h4>
+    <div class="timer-display">1 / 3</div>
+    <p class="info-text">Current attempt</p>
+  </div>
+</aside>
+
+    </main>
+
+    <footer>
+      <small>&copy; 2025 AI Proctor System. Your activity is being monitored and recorded.</small>
+    </footer>
+  </div>
+  <script src="/static/quiz.js"></script>
+</body>
+</html>

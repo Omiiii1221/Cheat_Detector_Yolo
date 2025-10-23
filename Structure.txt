@@ -1,0 +1,10 @@
+quiz-cheat-detector/
+├─ app.py
+├─ detector.py
+├─ requirements.txt
+├─ yolov8n.pt
+├─ templates/
+│  └─ quiz.html
+└─ static/
+   ├─ quiz.js
+   └─ styles.css
