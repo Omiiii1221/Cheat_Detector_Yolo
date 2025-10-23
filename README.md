@@ -305,7 +305,6 @@ pip install opencv-python mediapipe ultralytics numpy pillow flask flask-cors
 - ✅ Firefox
 - ✅ Safari
 - ✅ Edge
-- ❌ Internet Explorer (Not supported)
 
 ## 🛡️ Security Notes
 
